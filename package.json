@@ -1,0 +1,31 @@
+{
+  "name": "pi-rm-to-trash",
+  "version": "0.1.0",
+  "description": "pi extension: redirect every `rm` to the macOS `trash` command, so nothing is ever permanently deleted",
+  "type": "module",
+  "license": "MIT",
+  "author": "BaiSonglin",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dpochita/pi-rm-to-trash.git"
+  },
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "pi",
+    "pi-package",
+    "pi-extension",
+    "rm",
+    "trash",
+    "safe-delete"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
